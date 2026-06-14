@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "cmd.exe",
+      "runtimeArgs": [
+        "/c",
+        "call",
+        "C:\\Users\\byusk\\OneDrive\\Documents\\Personal Website\\dev.cmd"
+      ],
+      "port": 5173
+    }
+  ]
+}

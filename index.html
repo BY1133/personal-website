@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ben Yuskewich - AI Engineer & Innovator</title>
+    <meta
+      name="description"
+      content="AI Engineer | Thought Leader | Innovator - Explore my projects, content, and connect with me!"
+    />
+    <meta name="author" content="Ben Yuskewich" />
+
+    <meta property="og:title" content="Ben Yuskewich - AI Engineer & Innovator" />
+    <meta
+      property="og:description"
+      content="AI Engineer | Thought Leader | Innovator - Explore my projects, content, and connect with me!"
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script>
+      // Apply saved/system theme before first paint to avoid a flash
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var dark =
+          stored === "dark" ||
+          (!stored && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        if (dark) document.documentElement.classList.add("dark");
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
